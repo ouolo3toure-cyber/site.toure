@@ -259,5 +259,34 @@
     © TOURE CÉSAR — Ingénieur des Techniques Agricoles
   </footer>
 
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+    function scrollToProfile() {
+        const hash = window.location.hash;
+
+        if (!hash) return;
+
+        const target = document.querySelector(hash);
+
+        if (!target) return;
+
+        const headerOffset = 90;
+        const targetPosition =
+            target.getBoundingClientRect().top +
+            window.pageYOffset -
+            headerOffset;
+
+        window.scrollTo({
+            top: targetPosition,
+            behavior: "smooth"
+        });
+    }
+
+    setTimeout(scrollToProfile, 100);
+
+    window.addEventListener("hashchange", scrollToProfile);
+});
+</script>
+  
 </body>
 </html>
