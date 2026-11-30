@@ -22,3 +22,7 @@
 .contact-cards .card p {
     margin: 0;
 }
+/* Positionnement correct des profils lors d'un accès par ancre */
+section[id] {
+    scroll-margin-top: 90px;
+}
